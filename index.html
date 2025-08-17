@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Petro Bangla Negotiation Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">Petro Bangla Negotiation</div>
+    <ul class="sidebar-menu">
+      <li class="active">Home</li>
+      <li>Master Data</li>
+      <li>Production</li>
+      <li>Quality</li>
+      <li>User Management</li>
+      <li>Administration</li>
+      <li>Reports</li>
+    </ul>
+  </aside>
+
+  <!-- Main content -->
+  <div class="main-content">
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <button id="menuToggle" class="hamburger">&#9776;</button>
+        <div class="title">Welcome to Petro Bangla Negotiation System</div>
+      </div>
+      <div class="navbar-right">
+        <span class="company-name">TekShilpa Limited</span>
+        <label class="switch">
+          <input type="checkbox" id="themeToggle" />
+          <span class="slider round"></span>
+        </label>
+        <div class="profile-wrapper">
+          <img src="https://i.pravatar.cc/40" class="profile-pic" id="profilePic" />
+          <div class="dropdown" id="dropdownMenu">
+            <button onclick="logout()">Logout</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Content body -->
+    <section class="content-body">
+      <div class="dashboard-widgets">
+        <div class="widget-card float-animation">Orders Placed: <strong>2,830</strong></div>
+        <div class="widget-card scale-animation">Orders Delivered: <strong>2,300</strong></div>
+        <div class="widget-card pulse-animation">Returned Items: <strong>530</strong></div>
+        <div class="widget-card float-animation delay">Pending Items: <strong>1,230</strong></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
